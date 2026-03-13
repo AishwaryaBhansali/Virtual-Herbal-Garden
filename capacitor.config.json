@@ -1,0 +1,6 @@
+{
+  "appId": "com.botanica.herbarium",
+  "appName": "herbarium",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
